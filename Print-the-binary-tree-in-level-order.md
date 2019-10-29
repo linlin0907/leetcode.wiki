@@ -26,3 +26,5 @@ def level(root):
                  next = []
                  line = []
 ```
+Time Complexity: 只遍历了一遍O(n)。
+Space Complexity: O(max(len(q))
